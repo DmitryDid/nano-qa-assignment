@@ -1,0 +1,9 @@
+# IntelliJ IDEA
+/.idea/
+/out/
+*.iml
+
+# Maven
+/java/target/
+/AGENTS.md
+/ai/
